@@ -113,9 +113,6 @@ logic split into small, single-purpose service modules under
 **ML:** Isolation Forest (scikit-learn)
 **Optional AI:** Anthropic API (Claude), with a deterministic template fallback
 
-No LangChain, RAG, vector databases, Postgres, Redis, Kafka,
-Kubernetes, Docker, microservices, authentication, or deep learning —
-none of it is needed for what this project demonstrates.
 
 ---
 
